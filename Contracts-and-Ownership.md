@@ -93,6 +93,10 @@ This event fires when **any contract is completed** and can be used to:
 - Apply an **Ownership Factor** to that vessel’s data center
 - Persist ownership data for future revenue calculations
 
+## Contract Notes
+
+There is a Notes, Description, and Synopsys field in the Contract object that might enable me to add the Ownership Implications
+
 ---
 
 ## Vessel-Level Ownership
