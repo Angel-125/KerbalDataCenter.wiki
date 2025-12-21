@@ -15,6 +15,11 @@ The MechMort ][ Computer Core represents:
 - Automated orbital computing hardware
 - Continuous financial modeling and optimization
 - The practical (and slightly unsettling) embodiment of Mortimer Kerman’s worldview
+- Conceptually similar to the real-world containerized computer module
+- 2.5m in diameter, 5.625m long, ~ a space version of the Twenty-foot Equivalent Unit.
+- Mass: 9.3 mt
+- Thermal production: 250 kW
+- EC required: 250 EC/sec
 
 It converts **power, cooling, and uptime** into **revenue**, subject to KCS operational rules.
 
