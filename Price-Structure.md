@@ -33,7 +33,7 @@ BaseComputeValue
 × UptimeFactor
 × ThermalEfficiency
 × PowerMarginFactor
-
+× OwnershipFactor
 
 All factors are multiplicative.
 
