@@ -39,7 +39,7 @@ Calibration requirements depend on whether the data center is **orbital** or **l
 
 Orbital data centers require completing a fixed number of full orbits.
 
-CalibrationOrbitsRequired = <number of orbits>
+CalibrationOrbitsRequired = number-of-orbits
 
 
 **Requirements:**
@@ -56,7 +56,7 @@ Calibration progress is based on completed orbital periods.
 
 Landed data centers require continuous operation over time.
 
-CalibrationDaysRequired = <number of sidereal days>
+CalibrationDaysRequired = number-of-sidereal-days
 
 
 **Requirements:**
