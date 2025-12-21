@@ -1,5 +1,6 @@
 [Project Overview](Kerbal-Cloud-Services-Overview)  
 [Price Structure](Price-Structure)  
-[Calibration & Commissioning](Calibration-and-Commissioning)
+[Calibration & Commissioning](Calibration-and-Commissioning)  
+[Compute Modules](Compute-Modules)  
 
 
