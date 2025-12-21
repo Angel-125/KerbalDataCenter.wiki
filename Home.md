@@ -1,2 +1,2 @@
-\[Project Overview](Kerbal-Cloud-Services-Overview)
+[Project Overview](Kerbal-Cloud-Services-Overview)
 
