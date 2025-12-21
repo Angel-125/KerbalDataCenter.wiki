@@ -30,7 +30,7 @@ It converts **power, cooling, and uptime** into **revenue**, subject to KCS oper
 ## Part Description (In-Game)
 
 > **MechMort ][ Computer Core**  
-> This Artificially Intelligent Fiscal Optimization Unit converts surplus power, heat, and goodwill into revenue. Note: Profit projections assume optimal conditions and "reasonable risk tolerance." Warranty void if launched without adequate insurance.
+> This Artificially Intelligent Fiscal Optimization Unit converts surplus power, heat, and goodwill into revenue. Note: Profit projections assume optimal conditions and "reasonable risk tolerance." Warranty void if launched without adequate insurance. Includes MortGPT- but nobody uses it.
 
 ---
 
