@@ -1,5 +1,7 @@
 # 🧮 MechMort ][ Computer Core
 
+![](MechMoreConceptImage.png)
+
 The **MechMort ][ Computer Core** is the flagship **Compute Module** for Kerbal Cloud Services (KCS).
 
 Inspired by the same design philosophy as MechJeb, MechMort ][ automates the less glamorous side of spaceflight: **financial optimization**.
