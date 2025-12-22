@@ -7,7 +7,7 @@ Instead, it generates **Science Data**, which must be processed by existing KSP 
 
 This preserves Career balance while allowing late-game orbital research infrastructure.
 
-Tech node required: Advanced Science Tech (advScienceTech). This is a part upgrade for the MechMort.
+Tech node required: Advanced Science Tech (advScienceTech); Experimental Science (experimentalScience) - CTT. This is a part upgrade for the MechMort.
 
 Science mode should be a separate part module from finances mode.
 
