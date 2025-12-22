@@ -25,7 +25,7 @@ Specs:
 - Thermal production: 250 kW
 - EC required: 250 EC/sec
 
-Specs (MechMort ][ Lite)
+Specs (MechMort ][ Lite):
 - Tech Node: Advanced Electrics (advElectrics)
 - 2.5m in diameter, 1.875m long.
 - Mass: 3.2 mt
