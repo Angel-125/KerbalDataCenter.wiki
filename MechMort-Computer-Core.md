@@ -20,14 +20,14 @@ The MechMort ][ Computer Core represents:
 - Conceptually similar to the real-world containerized computer data center
 
 Specs:
-- Tech Node: Large Unmanned Systems (largeUnmanned)
+- Tech Node: Large Unmanned Systems (largeUnmanned); Advanced Automation (advanceAutomation) - CTT
 - 2.5m in diameter, 5.625m long, ~ a space version of the Twenty-foot Equivalent Unit.
 - Mass: 9.3 mt
 - Thermal production: 250 kW
 - EC required: 250 EC/sec
 
 Specs (MechMort ][ Lite):
-- Tech Node: Advanced Electrics (advElectrics)
+- Tech Node: Advanced Electrics (advElectrics); Large Scale Automation (largeScaleAutomation) - CTT
 - 2.5m in diameter, 1.875m long.
 - Mass: 3.2 mt
 - Thermal production: 85 kW
