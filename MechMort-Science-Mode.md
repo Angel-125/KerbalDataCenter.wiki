@@ -9,6 +9,8 @@ This preserves Career balance while allowing late-game orbital research infrastr
 
 Tech node required: Advanced Science Tech (advScienceTech). This is a part upgrade for the MechMort.
 
+Science mode should be a separate part module from finances mode.
+
 ---
 
 ## Design Philosophy
