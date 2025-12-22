@@ -1,6 +1,7 @@
 # Kerbal Cloud Services - Build orbiting data centers for profit!  
 [Project Overview](Kerbal-Cloud-Services-Overview)  
 [Price Structure](Price-Structure)  
+[Distance Based Revenue Multiplier And Payout Delay](Distance-Based-Revenue-Multiplier-And-Payout-Delay)  
 [Contracts & Ownership](Contracts-and-Ownership)  
 [Calibration & Commissioning](Calibration-and-Commissioning)  
 [Compute Modules](Compute-Modules)  
