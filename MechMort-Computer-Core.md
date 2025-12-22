@@ -17,7 +17,7 @@ The MechMort ][ Computer Core represents:
 - Part upgrade allows science data generation- but must select between science and funds.
 - The practical (and slightly unsettling) embodiment of Mortimer Kerman’s worldview
 - Includes MortGPT- but nobody uses it
-- Conceptually similar to the real-world containerized computer module
+- Conceptually similar to the real-world containerized computer data center
 
 Specs:
 - Tech Node: Large Unmanned Systems (largeUnmanned)
