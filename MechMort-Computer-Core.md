@@ -17,11 +17,14 @@ The MechMort ][ Computer Core represents:
 - The practical (and slightly unsettling) embodiment of Mortimer Kerman’s worldview
 - Includes MortGPT- but nobody uses it
 - Conceptually similar to the real-world containerized computer module
+
+Specs:
+- Tech Node: Large Unmanned Systems (largeUnmanned)
 - 2.5m in diameter, 5.625m long, ~ a space version of the Twenty-foot Equivalent Unit.
 - Mass: 9.3 mt
 - Thermal production: 250 kW
 - EC required: 250 EC/sec
-- A MechMort ][ Lite: 2.5m diameter, 1.875m long, 3.2 mt, 85 kW heat rejection, 85 EC/sec power requirements
+- A MechMort ][ Lite (Advanced Electrics - advElectrics): 2.5m diameter, 1.875m long, 3.2 mt, 85 kW heat rejection, 85 EC/sec power requirements
 
 It converts **power, cooling, and uptime** into **revenue**, subject to KCS operational rules.
 
