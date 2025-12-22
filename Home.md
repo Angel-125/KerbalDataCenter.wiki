@@ -4,5 +4,6 @@
 [Calibration & Commissioning](Calibration-and-Commissioning)  
 [Compute Modules](Compute-Modules)  
 [MechMort Computer Core](MechMort-Computer-Core)  
+[MechMort Science Mode](MechMort-Science-Mode)  
 [Operations Dashboard](Operations-Dashboard)  
 [Faults & Maintenance](Faults-and-Maintenance)  
