@@ -24,7 +24,13 @@ Specs:
 - Mass: 9.3 mt
 - Thermal production: 250 kW
 - EC required: 250 EC/sec
-- A MechMort ][ Lite (Advanced Electrics - advElectrics): 2.5m diameter, 1.875m long, 3.2 mt, 85 kW heat rejection, 85 EC/sec power requirements
+
+Specs (MechMort ][ Lite)
+- Tech Node: Advanced Electrics (advElectrics)
+- 2.5m in diameter, 1.875m long.
+- Mass: 3.2 mt
+- Thermal production: 85 kW
+- EC required: 85 EC/sec
 
 It converts **power, cooling, and uptime** into **revenue**, subject to KCS operational rules.
 
