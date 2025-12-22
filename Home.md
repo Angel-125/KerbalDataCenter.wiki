@@ -8,5 +8,7 @@
 [Operations Dashboard](Operations-Dashboard)  
 [Faults & Maintenance](Faults-and-Maintenance)  
 
-Real-World References
-[https://www.scientificamerican.com/article/data-centers-in-space/](https://www.scientificamerican.com/article/data-centers-in-space/)
+Real-World References  
+[https://www.scientificamerican.com/article/data-centers-in-space/](https://www.scientificamerican.com/article/data-centers-in-space/)  
+[https://www.forbes.com/sites/greatspeculations/2025/12/17/ai-data-centers-in-outer-space/](https://www.forbes.com/sites/greatspeculations/2025/12/17/ai-data-centers-in-outer-space/)  
+[https://arstechnica.com/space/2025/10/elon-musk-on-data-centers-in-orbit-spacex-will-be-doing-this/](https://arstechnica.com/space/2025/10/elon-musk-on-data-centers-in-orbit-spacex-will-be-doing-this/)  
