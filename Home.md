@@ -10,8 +10,8 @@
 [Faults & Maintenance](Faults-and-Maintenance)  
 
 # Required Mods
-[Contract Configurator](https://github.com/jrossignol/ContractConfigurator)  
-[System Heat](https://github.com/post-kerbin-mining-corporation/SystemHeat)  
+[Contract Configurator](https://forum.kerbalspaceprogram.com/topic/91625-1101-contract-configurator-v1305-2020-10-05/)  
+[System Heat](https://forum.kerbalspaceprogram.com/topic/193909-112x-systemheat-a-replacement-for-the-coreheat-system-july-21/)  
 
 Real-World References  
 [https://www.scientificamerican.com/article/data-centers-in-space/](https://www.scientificamerican.com/article/data-centers-in-space/)  
