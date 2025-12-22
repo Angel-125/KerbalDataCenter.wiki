@@ -14,6 +14,7 @@ The MechMort ][ Computer Core represents:
 
 - Automated orbital computing hardware
 - Continuous financial modeling and optimization
+- Part upgrade allows science data generation- but must select between science and funds.
 - The practical (and slightly unsettling) embodiment of Mortimer Kerman’s worldview
 - Includes MortGPT- but nobody uses it
 - Conceptually similar to the real-world containerized computer module
