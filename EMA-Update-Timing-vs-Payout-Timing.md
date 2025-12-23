@@ -1,6 +1,6 @@
 # ⏱ EMA Update Timing vs Payout Timing
 
-This page clarifies how **delta-time (Δt)** is used in the Exponential Moving Average (EMA) system, and why **EMA updates and payouts should be treated as separate concerns** in Kerbal Cloud Services (KCS).
+This page clarifies how **delta-time (Δt)** is used in the Exponential Moving Average (EMA) system, and why **EMA updates and payouts should be treated as separate concerns** in KerbalDataCenter (KDC).
 
 ---
 
@@ -21,7 +21,7 @@ It is **not**:
 
 ## Two Independent Timelines
 
-KCS uses two conceptually separate clocks:
+KDC uses two conceptually separate clocks:
 
 ### ⏱ EMA / State Tracking
 Used to smooth:
@@ -56,7 +56,7 @@ EMA can be updated at **any interval**, as long as Δt reflects the elapsed in-g
 
 Valid options include:
 - Every in-game hour
-- Every KCS controller tick
+- Every KDC controller tick
 - Only when payouts are evaluated
 
 Because EMA derives its responsiveness from time (`τ`), it is:
@@ -138,4 +138,4 @@ EMA already handles variability — let it.
 - Daily payouts with EMA-at-payout is valid and recommended for v1
 - Choose payout cadence based on **player clarity**, not math convenience
 
-This separation keeps KCS stable, readable, and time-warp friendly.
+This separation keeps KDC stable, readable, and time-warp friendly.

@@ -1,6 +1,6 @@
-# ⚠️ Faults & Maintenance (KCS Reliability Model)
+# ⚠️ Faults & Maintenance (KDC Reliability Model)
 
-Kerbal Cloud Services (KCS) uses a **simplified, event-driven fault system** to make orbital data centers feel alive without requiring constant player attention.
+KerbalDataCenter (KDC) uses a **simplified, event-driven fault system** to make orbital data centers feel alive without requiring constant player attention.
 
 This system is **self-contained**, purpose-built for economic infrastructure, and intentionally distinct from EVA Repairs’ continuous MTBF simulation.
 
@@ -10,7 +10,7 @@ This system is **self-contained**, purpose-built for economic infrastructure, an
 
 > Infrastructure should be reliable, not fragile.
 
-The KCS fault model is designed to:
+The KDC fault model is designed to:
 - Be **AFK-friendly**
 - Create occasional, meaningful intervention
 - Degrade **revenue**, not destroy vessels
@@ -35,7 +35,7 @@ There is no continuous wear bar or ticking failure counter.
 
 ## Role of MTBF
 
-KCS still assigns MTBF values to Compute Modules, but MTBF is **not tracked as wear over time**.
+KDC still assigns MTBF values to Compute Modules, but MTBF is **not tracked as wear over time**.
 
 Instead, MTBF acts as a **reliability modifier** that influences:
 
@@ -69,7 +69,7 @@ Well-designed stations experience fewer and milder faults.
 
 ## Fault Categories
 
-KCS uses a small number of clear, readable fault types.
+KDC uses a small number of clear, readable fault types.
 
 ### ⚡ Power Conditioning Fault
 - Reduced revenue output
@@ -154,13 +154,13 @@ Repairs are deterministic and never fail.
 - No random vessel destruction
 - No constant maintenance chores
 
-KCS faults create **interest**, not anxiety.
+KDC faults create **interest**, not anxiety.
 
 ---
 
 ## Summary
 
-- KCS uses an **event-driven fault model**
+- KDC uses an **event-driven fault model**
 - MTBF is a reliability modifier, not a wear counter
 - Faults degrade revenue, not hardware
 - Stress increases fault probability
@@ -168,4 +168,4 @@ KCS faults create **interest**, not anxiety.
 - System is AFK-friendly and transparent
 
 > EVA Repairs keeps ships flying.  
-> KCS Repairs keep accountants happy.
+> KDC Repairs keep accountants happy.

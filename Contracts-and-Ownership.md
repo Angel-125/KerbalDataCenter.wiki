@@ -1,6 +1,6 @@
 # 📜 Contracts & Ownership
 
-Kerbal Cloud Services (KCS) integrates with Career Mode contracts to support **funded construction of orbital data centers**.
+KerbalDataCenter (KDC) integrates with Career Mode contracts to support **funded construction of orbital data centers**.
 
 Contracts provide **upfront capital** to help players build expensive infrastructure, in exchange for a **permanent share of operational revenue**.
 
@@ -10,9 +10,9 @@ This system allows early access to large projects without destabilizing long-ter
 
 ## Contract System Overview
 
-- KCS uses **Contract Configurator** (required) to generate custom contracts
+- KDC uses **Contract Configurator** (required) to generate custom contracts
 - Contracts focus on:
-  - Constructing KCS data centers
+  - Constructing KDC data centers
   - Deploying them in specific orbits or locations
 - Completing a contract:
   - Grants the contract’s Funds reward
@@ -24,7 +24,7 @@ This system allows early access to large projects without destabilizing long-ter
 
 ## Ownership as Revenue Sharing
 
-Each KCS data center has an **Ownership Factor** that determines what fraction of its revenue is paid to the player.
+Each KDC data center has an **Ownership Factor** that determines what fraction of its revenue is paid to the player.
 
 Ownership is permanent unless explicitly modified by future mechanics (e.g., buyouts).
 
@@ -34,7 +34,7 @@ Ownership is permanent unless explicitly modified by future mechanics (e.g., buy
 
 | Contract Type | Ownership Factor | Narrative |
 |--------------|-----------------|-----------|
-| Private KCS investment | 1.0 | You fully own the data center |
+| Private KDC investment | 1.0 | You fully own the data center |
 | Kerbin government contract | 0.7 | Public–private partnership |
 | Corporate megacontract | 0.5 | You operate, they profit |
 | Interplanetary consortium | 0.3 | You are effectively a contractor |
@@ -65,7 +65,7 @@ Contracts must clearly state their ownership implications.
 
 Example contract language:
 
-> “KCS will retain 40% of operational revenue in exchange for construction funding.”
+> “KDC will retain 40% of operational revenue in exchange for construction funding.”
 
 This ensures the player explicitly consents to the tradeoff.
 
@@ -73,7 +73,7 @@ This ensures the player explicitly consents to the tradeoff.
 
 ## Contract Completion Hook
 
-KCS listens for contract completion events to apply ownership modifiers.
+KDC listens for contract completion events to apply ownership modifiers.
 
 ### Relevant KSP API
 
@@ -88,7 +88,7 @@ Contract.onCompleted.Add(MyMethodName);
 
 This event fires when **any contract is completed** and can be used to:
 
-- Detect KCS-specific contracts
+- Detect KDC-specific contracts
 - Identify the associated vessel
 - Apply an **Ownership Factor** to that vessel’s data center
 - Persist ownership data for future revenue calculations
@@ -145,7 +145,7 @@ This feature is listed only as an expansion hook.
 
 ## Summary
 
-- KCS construction contracts provide **upfront Funds**
+- KDC construction contracts provide **upfront Funds**
 - Contracts permanently reduce ownership unless self-funded
 - Ownership is implemented as a **revenue multiplier**
 - Contract completion is detected via `Contract.onCompleted`

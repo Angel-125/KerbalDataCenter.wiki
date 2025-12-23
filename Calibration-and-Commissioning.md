@@ -1,6 +1,6 @@
 # 📊 Data Center Calibration & Commissioning
 
-Before generating revenue, **Kerbal Cloud Services (KCS)** data centers must complete a **calibration phase**.  
+Before generating revenue, **KerbalDataCenter (KDC)** data centers must complete a **calibration phase**.  
 Calibration establishes baseline operational parameters and ensures the data center is stable, connected, and properly engineered.
 
 Calibration is required:
@@ -13,7 +13,7 @@ No revenue is generated until calibration is complete.
 
 ## Purpose of Calibration
 
-Calibration is not arbitrary. During this phase, KCS monitors the vessel to establish baseline values for:
+Calibration is not arbitrary. During this phase, KDC monitors the vessel to establish baseline values for:
 
 - **Power generation stability**
 - **CommNet connectivity stability**
@@ -145,4 +145,4 @@ Calibration completes once all required conditions are satisfied.
 - Configuration changes require recalibration
 - Calibration establishes real operational baselines
 
-This system ensures that Kerbal Cloud Services rewards **stable engineering**, not just part spam.
+This system ensures that KerbalDataCenter rewards **stable engineering**, not just part spam.

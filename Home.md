@@ -1,5 +1,5 @@
-# Kerbal Cloud Services - Build orbiting data centers for profit!  
-[Project Overview](Kerbal-Cloud-Services-Overview)  
+# KerbalDataCenter - Build orbiting data centers for profit!  
+[Project Overview](Kerbal-Data-Center-Overview)  
 [Price Structure](Price-Structure)  
 [Distance Based Revenue Multiplier And Payout Delay](Distance-Based-Revenue-Multiplier-And-Payout-Delay)  
 [EMA Update Timing vs Payout Timing](EMA-Update-Timing-vs-Payout-Timing.md)  

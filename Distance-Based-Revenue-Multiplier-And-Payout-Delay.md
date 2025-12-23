@@ -56,7 +56,7 @@ smoothedDistanceMeters + (instantDistanceMeters - smoothedDistanceMeters) * emaA
 
 
 > Notes:
-> - Initialize `smoothedDistanceMeters = instantDistanceMeters` when the vessel first becomes a KCS data center.
+> - Initialize `smoothedDistanceMeters = instantDistanceMeters` when the vessel first becomes a KDC data center.
 > - Recommended evaluation cadence: once per in-game hour, or per payout tick.
 
 ---

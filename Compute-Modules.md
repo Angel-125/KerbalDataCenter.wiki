@@ -1,9 +1,9 @@
 # 🧠 Compute Modules
 
-Compute Modules are the core functional parts of **Kerbal Cloud Services (KCS)** data centers.  
+Compute Modules are the core functional parts of **KerbalDataCenter (KDC)** data centers.  
 They represent orbital computing hardware that generates revenue when properly powered, cooled, connected, and calibrated.
 
-A KCS data center may consist of one or more Compute Modules installed on a single vessel.
+A KDC data center may consist of one or more Compute Modules installed on a single vessel.
 
 ---
 
@@ -34,7 +34,7 @@ This nominal value represents raw hardware capability before any scaling, effici
 
 ## Diminishing Returns from Module Stacking
 
-To prevent excessive scaling from stacking large numbers of Compute Modules on a single vessel, KCS applies **diminishing returns**.
+To prevent excessive scaling from stacking large numbers of Compute Modules on a single vessel, KDC applies **diminishing returns**.
 
 Effective compute capacity is calculated using a sublinear scaling function:
 

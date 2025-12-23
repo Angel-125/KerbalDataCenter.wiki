@@ -2,7 +2,7 @@
 
 ![](MechMoreConceptImage.png)
 
-The **MechMort Computer Core** is the flagship **Compute Module** for Kerbal Cloud Services (KCS).
+The **MechMort Computer Core** is the flagship **Compute Module** for KerbalDataCenter (KDC).
 
 Inspired by the same design philosophy as MechJeb, MechMort automates the less glamorous side of spaceflight: **financial optimization**.
 
@@ -35,7 +35,7 @@ Specs (MechMort ][):
 - Thermal production: 250 kW
 - EC required: 250 EC/sec
 
-It converts **power, cooling, and uptime** into **revenue**, subject to KCS operational rules.
+It converts **power, cooling, and uptime** into **revenue**, subject to KDC operational rules.
 
 ---
 
@@ -46,7 +46,7 @@ It converts **power, cooling, and uptime** into **revenue**, subject to KCS oper
 
 ---
 
-## Role in Kerbal Cloud Services
+## Role in KerbalDataCenter
 
 MechMort ][:
 - Provides base compute capacity
@@ -113,7 +113,7 @@ Messages are informational and non-blocking.
 
 ## Summary
 
-- MechMort ][ Computer Core is the primary KCS Compute Module
+- MechMort ][ Computer Core is the primary KDC Compute Module
 - Automates orbital revenue generation
 - Integrates with calibration, power, heat, and ownership systems
 - Uses understated corporate humor for flavor

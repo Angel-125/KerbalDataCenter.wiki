@@ -1,6 +1,6 @@
-# 📡 KCS Operations Dashboard
+# 📡 KDC Operations Dashboard
 
-The **KCS Operations Dashboard** is an in-game application that provides a centralized overview of all Kerbal Cloud Services (KCS) data centers.
+The **KDC Operations Dashboard** is an in-game application that provides a centralized overview of all KerbalDataCenter (KDC) data centers.
 
 It allows players to monitor operational status and revenue **without needing to manually visit each vessel**.
 
@@ -10,13 +10,13 @@ The app is accessible from the **Space Center scene**.
 
 ## Purpose
 
-KCS data centers are long-lived infrastructure that operate largely unattended.  
+KDC data centers are long-lived infrastructure that operate largely unattended.  
 The Operations Dashboard exists to:
 
 - Reduce micromanagement
 - Provide situational awareness
 - Surface problems early
-- Make large KCS networks manageable
+- Make large KDC networks manageable
 
 > The player runs infrastructure, not individual ships.
 
@@ -32,7 +32,7 @@ The Operations Dashboard exists to:
 
 ## Data Center Overview
 
-The Operations Dashboard displays a list of all detected KCS data centers.
+The Operations Dashboard displays a list of all detected KDC data centers.
 
 For each data center, the app shows:
 
@@ -78,7 +78,7 @@ The app provides high-level revenue information:
   - Total Funds generated per payout cycle
   - Next scheduled payout time
 
-This allows players to understand their KCS cash flow at a glance.
+This allows players to understand their KDC cash flow at a glance.
 
 ---
 
@@ -121,10 +121,10 @@ Alerts are informational and non-blocking.
 
 ## Summary
 
-- Centralized monitoring for all KCS data centers
+- Centralized monitoring for all KDC data centers
 - Accessible from the Space Center
 - Provides status, revenue, and alerts
 - One-click access to vessels
 - Designed to reduce micromanagement
 
-The KCS Operations Dashboard makes large-scale orbital infrastructure **practical and understandable**.
+The KDC Operations Dashboard makes large-scale orbital infrastructure **practical and understandable**.

@@ -1,6 +1,6 @@
 # 💰 Price Structure
 
-This page describes how **Kerbal Cloud Services (KCS)** calculates revenue from orbital data centers, including base generation, multipliers, and delayed payouts based on distance.
+This page describes how **KerbalDataCenter (KDC)** calculates revenue from orbital data centers, including base generation, multipliers, and delayed payouts based on distance.
 
 The goal is to reward **difficulty and distance** without breaking Career Mode balance.
 
@@ -8,7 +8,7 @@ The goal is to reward **difficulty and distance** without breaking Career Mode b
 
 ## Overview
 
-KCS revenue is governed by two independent concepts:
+KDC revenue is governed by two independent concepts:
 
 1. **Revenue Generation** – how much money a data center earns
 2. **Revenue Payout** – how often that money is delivered to the player
@@ -55,7 +55,7 @@ This represents:
 
 ## Orbit Multiplier (Science-Derived)
 
-KCS uses **stock KSP science situation multipliers** as revenue multipliers.
+KDC uses **stock KSP science situation multipliers** as revenue multipliers.
 
 ### Low vs High Orbit
 
@@ -195,4 +195,4 @@ They are listed here only to show expansion headroom.
 - **Distance delays payout, not value**
 - **Revenue is continuous, delivery is discrete**
 
-This structure forms the economic backbone of Kerbal Cloud Services.
+This structure forms the economic backbone of KerbalDataCenter.
