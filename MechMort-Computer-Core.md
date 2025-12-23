@@ -27,7 +27,7 @@ Specs (MechMort):
 - Mass: 3.2 mt
 - Thermal production: 85 kW
 - EC required: 85 EC/sec
-- Funds/Day: 220
+- Funds/Day (Kerbin Orbit): 220
 
 Specs (MechMort ][):
 - Tech Node: Large Unmanned Systems (largeUnmanned); Advanced Automation (advanceAutomation) - CTT
@@ -35,7 +35,7 @@ Specs (MechMort ][):
 - Mass: 9.3 mt
 - Thermal production: 250 kW
 - EC required: 250 EC/sec
-- Funds/Day: 330
+- Funds/Day (Kerbin Orbit): 330
 
 It converts **power, cooling, and uptime** into **revenue**, subject to KDC operational rules.
 
