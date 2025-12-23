@@ -41,10 +41,13 @@ It converts **power, cooling, and uptime** into **revenue**, subject to KDC oper
 
 ---
 
-## Part Description (In-Game)
+## Part Descriptions (In-Game)
+
+> **MechMort Computer Core**  
+> This Artificially Intelligent Fiscal Optimization Unit converts surplus power, heat, and goodwill into revenue. Warranty void if launched without adequate insurance. Includes MortGPT- but nobody uses it. Note: Profit projections assume optimal conditions and "reasonable risk tolerance."
 
 > **MechMort ][ Computer Core**  
-> This Artificially Intelligent Fiscal Optimization Unit converts surplus power, heat, and goodwill into revenue. Warranty void if launched without adequate insurance. Includes MortGPT- but nobody uses it. Note: Profit projections assume optimal conditions and "reasonable risk tolerance."
+> This Artificially Intelligent Fiscal Optimization Unit represents the final evolution of autonomous revenue management. Designed to operate continuously, indefinitely, and without hesitation. Includes MortGPT. Access has been restricted. Note: Profit projections assume optimal conditions and that all risks deemed "statistically insignificant" are, in fact, insignificant.
 
 ---
 
