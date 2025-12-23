@@ -1,6 +1,6 @@
 # 📡 KDC Operations Dashboard
 
-The **KDC Operations Dashboard** is an in-game application that provides a centralized overview of all KerbalDataCenter (KDC) data centers.
+The **KDC Operations Dashboard** is an in-game application that provides a centralized overview of all Kerbal Data Center (KDC) data centers.
 
 It allows players to monitor operational status and revenue **without needing to manually visit each vessel**.
 

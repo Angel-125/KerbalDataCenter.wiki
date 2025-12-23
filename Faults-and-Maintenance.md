@@ -1,6 +1,6 @@
 # ⚠️ Faults & Maintenance (KDC Reliability Model)
 
-KerbalDataCenter (KDC) uses a **simplified, event-driven fault system** to make orbital data centers feel alive without requiring constant player attention.
+Kerbal Data Center (KDC) uses a **simplified, event-driven fault system** to make orbital data centers feel alive without requiring constant player attention.
 
 This system is **self-contained**, purpose-built for economic infrastructure, and intentionally distinct from EVA Repairs’ continuous MTBF simulation.
 

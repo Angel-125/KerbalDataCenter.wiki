@@ -1,4 +1,4 @@
-# KerbalDataCenter - Build orbiting data centers for profit!  
+# Kerbal Data Center - Build orbiting data centers for profit!  
 [Project Overview](Kerbal-Data-Center-Overview)  
 [Price Structure](Price-Structure)  
 [Distance Based Revenue Multiplier And Payout Delay](Distance-Based-Revenue-Multiplier-And-Payout-Delay)  

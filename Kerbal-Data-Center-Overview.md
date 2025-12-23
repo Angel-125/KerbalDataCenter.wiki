@@ -1,11 +1,11 @@
-# ☁️ KerbalDataCenter (KDC)
+# ☁️ Kerbal Data Center (KDC)
 **Build Orbital Data Centers & Generate Funds**
 
 ---
 
 ## Overview
 
-**KerbalDataCenter (KDC)** is a Career Mode–focused mod that introduces **orbital data centers as long-term revenue-generating infrastructure**.
+**Kerbal Data Center (KDC)** is a Career Mode–focused mod that introduces **orbital data centers as long-term revenue-generating infrastructure**.
 
 Players launch heavy compute modules into orbit, integrate them with power and thermal systems, and earn **Funds over time** based on operational health, location, and maintenance.
 
@@ -29,7 +29,7 @@ Revenue depends on four mandatory operational factors:
 
 ## Design Pillars
 
-These six pillars define the scope and philosophy of KerbalDataCenter.  
+These six pillars define the scope and philosophy of Kerbal Data Center.  
 They are **conceptual anchors**, not an implementation order.
 
 ---

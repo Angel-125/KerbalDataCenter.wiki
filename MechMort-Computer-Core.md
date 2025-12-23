@@ -2,7 +2,7 @@
 
 ![](MechMoreConceptImage.png)
 
-The **MechMort Computer Core** is the flagship **Compute Module** for KerbalDataCenter (KDC).
+The **MechMort Computer Core** is the flagship **Compute Module** for Kerbal Data Center (KDC).
 
 Inspired by the same design philosophy as MechJeb, MechMort automates the less glamorous side of spaceflight: **financial optimization**.
 
@@ -46,7 +46,7 @@ It converts **power, cooling, and uptime** into **revenue**, subject to KDC oper
 
 ---
 
-## Role in KerbalDataCenter
+## Role in Kerbal Data Center
 
 MechMort ][:
 - Provides base compute capacity

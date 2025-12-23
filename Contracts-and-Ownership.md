@@ -1,6 +1,6 @@
 # 📜 Contracts & Ownership
 
-KerbalDataCenter (KDC) integrates with Career Mode contracts to support **funded construction of orbital data centers**.
+Kerbal Data Center (KDC) integrates with Career Mode contracts to support **funded construction of orbital data centers**.
 
 Contracts provide **upfront capital** to help players build expensive infrastructure, in exchange for a **permanent share of operational revenue**.
 

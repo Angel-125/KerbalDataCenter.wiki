@@ -1,6 +1,6 @@
 # ⏱ EMA Update Timing vs Payout Timing
 
-This page clarifies how **delta-time (Δt)** is used in the Exponential Moving Average (EMA) system, and why **EMA updates and payouts should be treated as separate concerns** in KerbalDataCenter (KDC).
+This page clarifies how **delta-time (Δt)** is used in the Exponential Moving Average (EMA) system, and why **EMA updates and payouts should be treated as separate concerns** in Kerbal Data Center (KDC).
 
 ---
 

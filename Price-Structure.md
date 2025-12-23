@@ -1,6 +1,6 @@
 # 💰 Price Structure
 
-This page describes how **KerbalDataCenter (KDC)** calculates revenue from orbital data centers, including base generation, multipliers, and delayed payouts based on distance.
+This page describes how **Kerbal Data Center (KDC)** calculates revenue from orbital data centers, including base generation, multipliers, and delayed payouts based on distance.
 
 The goal is to reward **difficulty and distance** without breaking Career Mode balance.
 
@@ -195,4 +195,4 @@ They are listed here only to show expansion headroom.
 - **Distance delays payout, not value**
 - **Revenue is continuous, delivery is discrete**
 
-This structure forms the economic backbone of KerbalDataCenter.
+This structure forms the economic backbone of Kerbal Data Center.

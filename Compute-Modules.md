@@ -1,6 +1,6 @@
 # 🧠 Compute Modules
 
-Compute Modules are the core functional parts of **KerbalDataCenter (KDC)** data centers.  
+Compute Modules are the core functional parts of **Kerbal Data Center (KDC)** data centers.  
 They represent orbital computing hardware that generates revenue when properly powered, cooled, connected, and calibrated.
 
 A KDC data center may consist of one or more Compute Modules installed on a single vessel.
