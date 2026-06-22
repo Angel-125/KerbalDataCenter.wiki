@@ -91,7 +91,7 @@ KDC uses a **self-contained reliability system** designed for economic
 infrastructure. It is intentionally separate from EVA Repairs' continuous wear
 simulation.
 
-- MTBF is a reliability modifier, not a wear counter
+- `ReliabilityFactor` is a dimensionless hardware modifier, not a wear counter
 - Operational stress influences discrete fault events
 - Faults reduce revenue or take a Compute Module offline
 - Faults never destroy the vessel

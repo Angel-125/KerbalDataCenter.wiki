@@ -60,7 +60,7 @@ MechMort ][:
 - Participates in:
   - Calibration
   - Revenue generation
-  - Reliability and event-driven faults (MTBF)
+  - `ReliabilityFactor` and event-driven faults
   - Ownership and contract mechanics
 
 Revenue is calculated at the **vessel level**, not per-module.

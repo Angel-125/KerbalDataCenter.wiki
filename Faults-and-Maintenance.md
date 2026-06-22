@@ -2,7 +2,7 @@
 
 Kerbal Data Center (KDC) uses a **simplified, event-driven fault system** to make orbital data centers feel alive without requiring constant player attention.
 
-This system is **self-contained**, purpose-built for economic infrastructure, and intentionally distinct from EVA Repairs’ continuous MTBF simulation.
+This system is **self-contained**, purpose-built for economic infrastructure, and intentionally distinct from EVA Repairs' continuous wear simulation.
 
 ---
 
@@ -33,22 +33,42 @@ There is no continuous wear bar or ticking failure counter.
 
 ---
 
-## Role of MTBF
+## Role of `ReliabilityFactor`
 
-KDC still assigns MTBF values to Compute Modules, but MTBF is **not tracked as wear over time**.
+KDC assigns each Compute Module a dimensionless `ReliabilityFactor`. Higher
+values represent more reliable hardware; the value never decays over time.
 
-Instead, MTBF acts as a **reliability modifier** that influences:
+`ReliabilityFactor` influences:
 
 - Probability of fault events
 - Severity of faults when they occur
 - Speed of fault escalation
 - Likelihood of catastrophic outcomes
 
-### Example MTBF Values
-- **MechMort ][ Core:** 30,000 hours
-- **MechMort ][ Lite:** 20,000 hours
+### Initial `ReliabilityFactor` Values
+- **MechMort ][ Core:** 1.0
+- **MechMort ][ Lite:** 0.67
 
-Higher MTBF means faults are rarer, milder, and escalate more slowly.
+The Core defines the standard reliability baseline. The Lite's lower factor
+makes faults more likely under otherwise identical operating conditions.
+
+### Fault Probability
+
+KDC combines the hardware factor with a globally balanced base fault rate and
+the module's current operational stress:
+
+```text
+ModuleFaultRate =
+    BaseFaultRate × OperationalStress / ReliabilityFactor
+
+FaultProbability =
+    1 - exp(-ModuleFaultRate × ElapsedHours)
+```
+
+This probability model is time-warp safe and supports variable controller tick
+intervals. A fault remains a random event; there is no scheduled failure time.
+The ratio `OperationalStress / ReliabilityFactor` may also bias fault severity
+and escalation when an event occurs.
 
 ---
 
@@ -98,13 +118,13 @@ Catastrophic events are **very rare** and never destroy the vessel.
 
 ## Fault Frequency
 
-With typical MTBF values (20k–30k hours):
+With the base fault rate tuned for `ReliabilityFactor` values near 1.0:
 
 - Stable stations:  
   - One minor fault every **1–3 Kerbin years**
 - Stressed stations:  
   - Higher fault probability
-- Overbuilt stations:  
+- Well-engineered stations:
   - Faults are rare and mild
 
 Faults scale with stress, not calendar time.
@@ -149,7 +169,7 @@ Repairs are deterministic and never fail.
 
 ## What This System Avoids
 
-- No continuous MTBF decay
+- No continuous reliability decay
 - No hidden timers
 - No random vessel destruction
 - No constant maintenance chores
@@ -161,7 +181,7 @@ KDC faults create **interest**, not anxiety.
 ## Summary
 
 - KDC uses an **event-driven fault model**
-- MTBF is a reliability modifier, not a wear counter
+- `ReliabilityFactor` modifies fault rate; it is not a wear counter
 - Faults degrade revenue, not hardware
 - Stress increases fault probability
 - Repairs are simple and physical

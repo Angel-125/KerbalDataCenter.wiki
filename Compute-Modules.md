@@ -86,8 +86,9 @@ Compute Modules interact with:
 - **Power & Thermal Systems**  
   Modules increase baseline ElectricCharge demand and System Heat output.
 
-- **Reliability (MTBF)**
-  MTBF is a reliability modifier, not a wear counter. Larger clusters increase
+- **`ReliabilityFactor`**
+  `ReliabilityFactor` is a dimensionless hardware modifier, not a wear counter.
+  Higher values mean greater reliability. Larger clusters increase
   compute-density stress and therefore the probability or severity of discrete
   fault events.
 
