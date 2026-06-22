@@ -130,7 +130,7 @@ Calibration completes once all required conditions are satisfied.
 - Calibration integrates naturally with:
   - Power margin mechanics
   - System Heat
-  - MTBF degradation
+  - MTBF-based reliability and fault checks
   - CommNet requirements
 
 > Calibration is the bridge between construction and operation.

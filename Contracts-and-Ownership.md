@@ -47,7 +47,7 @@ Ownership is applied as a multiplier to revenue generation:
 
 FundsGeneratedPerDay =
 BaseRevenue
-× OrbitMultiplier
+× DistanceMultiplier
 × PolarBonus
 × OperationalHealth
 × OwnershipFactor

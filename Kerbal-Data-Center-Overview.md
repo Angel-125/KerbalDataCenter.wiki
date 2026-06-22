@@ -51,7 +51,7 @@ Conceptual formula:
 
 Funds / day =
 Compute Capacity
-× Orbit Multiplier
+× Distance Multiplier
 × Uptime
 × Thermal Efficiency
 × Power Margin
@@ -85,39 +85,35 @@ Compute Capacity
 
 ---
 
-### 5️⃣ Degradation & Wear (MTBF-Based)
+### 5️⃣ Event-Driven Faults & Maintenance
 
-Using **EVA Repairs / MTBF mechanics**:
+KDC uses a **self-contained reliability system** designed for economic
+infrastructure. It is intentionally separate from EVA Repairs' continuous wear
+simulation.
 
-- Compute modules degrade over time
-- Degradation effects include:
-  - Lower revenue efficiency
-  - Increased power draw
-  - Increased heat output
-  - Random partial failures
-- Kerbals on EVA can:
-  - Repair modules
-  - Restore efficiency
-  - Extend operational lifespan
+- MTBF is a reliability modifier, not a wear counter
+- Operational stress influences discrete fault events
+- Faults reduce revenue or take a Compute Module offline
+- Faults never destroy the vessel
+- Repairs require EVA and consume stock Repair Kits
+- Repairs are deterministic and restore the affected operation
 
-Stations age. Engineers matter.
+Stable engineering reduces maintenance pressure. Engineers still matter,
+without turning the station into a collection of hidden countdown timers.
 
 ---
 
-### 6️⃣ Orbit-Based Revenue Multipliers
+### 6️⃣ Distance-Based Revenue Multipliers
 
-Location directly affects profitability.
+Location directly affects profitability through a config-free multiplier derived
+from the data center's EMA-smoothed distance to Kerbin.
 
-Example conceptual tiers:
+- Revenue grows logarithmically with distance
+- The multiplier is capped to remain stable in large planet packs
+- Polar or near-polar orbits receive a separate +20% bonus
+- The same smoothed distance determines payout settlement delay
 
-| Orbit Type | Multiplier | Description |
-|----------|------------|-------------|
-| Low Kerbin Orbit | 1.0× | General cloud compute |
-| Polar Orbit | 1.2× | Observation & analytics |
-| Munar Orbit | 1.4× | Deep-space services |
-| Interplanetary | 2.0× | Exotic off-world compute |
-
-Harder logistics yield higher rewards.
+Farther infrastructure earns more, while its revenue takes longer to settle.
 
 ---
 

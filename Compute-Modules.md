@@ -14,7 +14,7 @@ A **Compute Module** provides:
 - A fixed amount of **base compute capacity**
 - Continuous **ElectricCharge consumption**
 - Continuous **System Heat generation**
-- Participation in **calibration**, **degradation**, and **revenue generation**
+- Participation in **calibration**, **reliability**, and **output generation**
 
 Compute Modules do **not** generate revenue on their own.  
 Revenue is calculated at the **data center (vessel) level**, based on all installed Compute Modules and operational conditions.
@@ -55,7 +55,7 @@ As more Compute Modules are added to a single vessel:
 - Each additional module contributes **less effective compute**
 - Power consumption continues to scale linearly
 - Heat generation continues to scale linearly
-- Maintenance and MTBF pressure increase
+- Compute-density stress and fault pressure increase
 
 This encourages:
 - Multiple smaller data centers
@@ -86,8 +86,10 @@ Compute Modules interact with:
 - **Power & Thermal Systems**  
   Modules increase baseline ElectricCharge demand and System Heat output.
 
-- **Degradation (MTBF)**  
-  Larger clusters experience increased maintenance pressure over time.
+- **Reliability (MTBF)**
+  MTBF is a reliability modifier, not a wear counter. Larger clusters increase
+  compute-density stress and therefore the probability or severity of discrete
+  fault events.
 
 - **Revenue Generation**  
   Effective compute capacity feeds directly into revenue calculations.

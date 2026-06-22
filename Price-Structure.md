@@ -13,9 +13,9 @@ KDC revenue is governed by two independent concepts:
 1. **Revenue Generation** – how much money a data center earns
 2. **Revenue Payout** – how often that money is delivered to the player
 
-Harder orbits generate **more value**, but distant locations deliver that value **more slowly**.
+Farther deployments generate **more value**, but deliver that value **more slowly**.
 
-> Difficulty increases profit.  
+> Distance increases profit.
 > Distance delays gratification.
 
 ---
@@ -28,7 +28,7 @@ Revenue is generated continuously while a data center is operational.
 
 FundsGeneratedPerDay =
 BaseComputeValue
-× OrbitMultiplier
+× DistanceMultiplier
 × PolarOrbitBonus
 × UptimeFactor
 × ThermalEfficiency
@@ -53,30 +53,29 @@ This represents:
 
 ---
 
-## Orbit Multiplier (Science-Derived)
+## Distance Multiplier (Config-Free)
 
-KDC uses **stock KSP science situation multipliers** as revenue multipliers.
+KDC derives revenue scaling from the data center's EMA-smoothed distance to
+Kerbin. It does not use stock science situation multipliers or per-body
+configuration.
 
-### Low vs High Orbit
+```text
+DistanceMultiplier =
+    1 + MultiplierSlope × log10(1 + SmoothedDistanceMeters / DistanceScaleMeters)
 
-- **Low Orbit**: below the body’s “high space” threshold
-- **High Orbit**: above that threshold, within the SOI
+DistanceMultiplier = clamp(1, DistanceMultiplier, MaxMultiplier)
+```
 
-### Example Multipliers (Reference Values)
+Practical v1 defaults:
 
-| Celestial Body | High Orbit | Low Orbit |
-|---------------|-----------:|----------:|
-| Kerbin | 0.3× | 1.0× |
-| Mun | 2.0× | 3.0× |
-| Minmus | 3.0× | 4.0× |
-| Duna | 5.0× | 7.0× |
-| Eve | 5.0× | 7.0× |
-| Jool | 6.0× | 8.0× |
-| Eeloo | 7.0× | 9.0× |
+- `DistanceScaleMeters` = 10,000,000 meters
+- `MultiplierSlope` = 2.0
+- `MaxMultiplier` = 8.0
+- EMA smoothing time constant = 12 hours
 
-> These values mirror stock science balance and player expectations.
-
-Exact values may be tuned during implementation.
+This rewards distant infrastructure while remaining stable and planet-pack
+agnostic. See [Distance Based Revenue Multiplier And Payout Delay](Distance-Based-Revenue-Multiplier-And-Payout-Delay)
+for the complete formula and EMA inputs.
 
 ---
 
@@ -89,7 +88,7 @@ Polar or near-polar orbits provide improved coverage and analytics.
 PolarOrbitBonus = 1.2×
 
 
-- Applies on top of the orbit multiplier
+- Applies on top of the distance multiplier
 - Requires inclination within a defined polar range
 - Exact inclination thresholds will be defined later using real-world conventions
 
@@ -124,14 +123,18 @@ This prevents distant data centers from trivializing Career Mode cash flow.
 
 ---
 
-## Payout Interval by Distance Tier
+## Payout Delay from Smoothed Distance
 
-| Distance Tier | Example Bodies | Payout Interval |
-|--------------|---------------|-----------------|
-| Local | Kerbin | 1 day |
-| Near | Mun, Minmus | 7 days |
-| Interplanetary | Duna, Eve | 30 days |
-| Deep Space | Jool, Eeloo | 90 days |
+Payout delay uses the same EMA-smoothed distance as the revenue multiplier:
+
+```text
+PayoutDelaySeconds =
+    SmoothedDistanceMeters / SettlementSpeedMetersPerSecond
+```
+
+The practical v1 settlement speed is `100,000 m/s`. Optional minimum and maximum
+clamps may be added during balancing. This continuous formula replaces fixed
+body or distance tiers and remains compatible with planet packs.
 
 ---
 
@@ -142,7 +145,7 @@ Internally, funds accumulate continuously:
 AccumulatedFunds += FundsGeneratedPerDay × deltaTime
 
 
-When the payout interval elapses:
+When accumulated revenue has reached its distance-derived settlement time:
 - Accumulated funds are transferred to the player
 - The accumulator resets
 - A notification is displayed
@@ -156,10 +159,8 @@ When the payout interval elapses:
 - Long-term profitability is higher off-world
 - Short-term cash flow remains Kerbin-focused
 
-This mirrors:
-- Science progression
-- Contract pacing
-- Interplanetary mission planning
+This complements contract pacing and interplanetary mission planning without
+coupling revenue to stock science multipliers.
 
 ---
 
@@ -190,7 +191,7 @@ They are listed here only to show expansion headroom.
 
 ## Summary
 
-- **Science multipliers → revenue multipliers**
+- **EMA-smoothed distance → capped revenue multiplier**
 - **Polar orbits add +20%**
 - **Distance delays payout, not value**
 - **Revenue is continuous, delivery is discrete**
